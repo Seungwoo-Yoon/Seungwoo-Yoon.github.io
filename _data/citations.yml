@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-07-15'
+  last_updated: '2026-08-03'
 papers:
   iMepLP0AAAAJ:u-x6o8ySG0sC:
     citations: 1
@@ -7,5 +7,5 @@ papers:
     year: '2026'
   iMepLP0AAAAJ:u5HHmVD_uO8C:
     citations: 3
-    title: Decomposing Complex Visual Comprehension into Atomic Visual Skills for Vision Language Models
+    title: Decomposing complex visual comprehension into atomic visual skills for vision language models
     year: '2025'
