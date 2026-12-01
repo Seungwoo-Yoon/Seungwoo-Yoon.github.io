@@ -25,7 +25,7 @@ cv:
         end_date: 
         score: ""
         highlights:
-          - "GPA: 4.23 / 4.3"
+          - "GPA: 4.2 / 4.3"
 
     Experience:
       - company: Visual & Geometric Intelligence Lab
@@ -57,7 +57,7 @@ cv:
       - title: Creative Design Fair, Silver Prize
         date: 2025
         awarder: SNU College of Engineering
-        summary: Conference expenses for TBD were covered by a prize.
+        summary: Conference expenses for CVPR were covered by a prize.
 
       - title: Presidential Science Scholarship
         date: 2023
